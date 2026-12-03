@@ -15,3 +15,19 @@
 3. When is ?? better than || ?
 4. Which error name did JSON.parse produce for single-quoted text?
 5. localStorage can only keep text. How do JSON.stringify and JSON.parse solve this?
+
+
+## Bug log (Task 7)
+ 
+| # | Symptom (what I saw) | Cause | Fix |
+|---|----------------------|-------|-----|
+| 1 | ... | ... | ... |
+| 2 | ... | ... | ... |
+| 3 | ... | ... | ... |
+| 4 | ... | ... | ... |
+| 5 | ... | ... | ... |
+| 6 | ... | ... | ... |
+| 7 | ... | ... | ... |
+| 8 | ... | ... | ... |
+| 9 | ... | ... | ... |
+| 10 | ... | ... | ... |
