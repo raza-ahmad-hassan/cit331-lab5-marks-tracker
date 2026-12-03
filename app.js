@@ -157,3 +157,6 @@ form.addEventListener("submit", (event) => {
   formMessage.textContent = "Record added.";
   render();
 });
+let records = loadRecords() ?? [...sampleData];   // saved data, or a copy of the sample
+  saveRecords(records);
+  form.reset();
